@@ -1,0 +1,210 @@
+
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Upptäck Gävle</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    line-height: 1.6;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+/* NAVIGATION */
+nav {
+    background: #0d3b66;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #f4d35e;
+}
+
+/* HERO SECTION */
+.hero {
+    height: 90vh;
+    background: url("https://images.unsplash.com/photo-1606925797303-2a6c6b3b2e1c") no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 4rem;
+    background: rgba(0,0,0,0.5);
+    padding: 20px 40px;
+    border-radius: 10px;
+}
+
+/* SECTIONS */
+section {
+    padding: 60px 10%;
+}
+
+section h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2.5rem;
+    color: #0d3b66;
+}
+
+/* CARDS */
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+/* FOOTER */
+footer {
+    background: #0d3b66;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* RESPONSIVE TEXT */
+@media(max-width: 768px){
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+    <ul>
+        <li><a href="#om">Om Gävle</a></li>
+        <li><a href="#historia">Historia</a></li>
+        <li><a href="#sevardheter">Sevärdheter</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+    <h1>Upptäck Gävle</h1>
+</div>
+
+<!-- OM -->
+<section id="om">
+    <h2>Om Gävle</h2>
+    <p style="text-align:center; max-width:800px; margin:auto;">
+        Gävle är en kuststad i Gävleborgs län vid Bottenhavet. 
+        Staden är känd för sin rika historia, vackra natur och den berömda Gävlebocken.
+        Med sin kombination av stadsliv och närhet till hav och skog är Gävle en attraktiv plats att bo och besöka.
+    </p>
+</section>
+
+<!-- HISTORIA -->
+<section id="historia">
+    <h2>Historia</h2>
+    <div class="card-container">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1528909514045-2fa4ac7a08ba" alt="Gammal stad">
+            <div class="card-content">
+                <h3>Medeltiden</h3>
+                <p>Gävle grundades på 1400-talet och utvecklades snabbt till en viktig handelsstad.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" alt="Hamnen">
+            <div class="card-content">
+                <h3>Handel & Hamn</h3>
+                <p>Stadens hamn har haft stor betydelse för handel och sjöfart genom historien.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SEVÄRDHETER -->
+<section id="sevardheter">
+    <h2>Sevärdheter</h2>
+    <div class="card-container">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1549887534-3db4a0f90a6f" alt="Slott">
+            <div class="card-content">
+                <h3>Gävle Slott</h3>
+                <p>Ett historiskt slott som idag används som residens för landshövdingen.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba" alt="Julbock">
+            <div class="card-content">
+                <h3>Gävlebocken</h3>
+                <p>Den berömda julbocken som sätts upp varje år på Slottstorget.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470" alt="Natur">
+            <div class="card-content">
+                <h3>Natur & Hav</h3>
+                <p>Närhet till skogar, stränder och naturreservat gör Gävle unikt.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    © 2026 Upptäck Gävle | Skapad med HTML & CSS
+</footer>
+
+</body>
+</html>
